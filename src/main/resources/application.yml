@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: jasperstudio
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.example.jasperstudio: INFO
+
+app:
+  jasper:
+    java-source: 1.8
+    java-target: 1.8
